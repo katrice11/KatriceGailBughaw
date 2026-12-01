@@ -17,11 +17,10 @@ I'm **Katrice Gail D. Bughaw**, with a flair for coding and database management 
 
 ## 📜 Certifications
 
-- [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=YOUR_BADGE_ID)
-- [Oracle Cloud Data Management 2026 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=YOUR_BADGE_ID)
-- [Oracle Cloud Infrastructure 2026 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=YOUR_BADGE_ID)
-- [SQL and Relational Databases 101](https://www.freecodecamp.org/certification/YOUR_USERNAME/relational-database-v8)
-
+- [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=3753B49D79BC61D0DB6C975C4E09028BD034A255CAB96A017AA2F6ACC7D13397)
+- [Oracle Cloud Data Management 2026 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=5E55952FBAC0B62934A8B48B1011C359D726DE8BC5FF8DA2808C8B09493C0DC0)
+- [Oracle Cloud Infrastructure 2026 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=CB329DD206CAE766013B7B7F5B7C095233D31FFB35E00C9DDA3C5A1FEA217E3F)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/f51cd20a1f5d43a39ce313ce7e91df5c)
 ---
 
 ## 🛠️ Skill Sets
